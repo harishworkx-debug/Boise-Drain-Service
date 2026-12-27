@@ -114,7 +114,7 @@ export const serviceKeywordStrategies: Record<string, KeywordStrategy> = {
     searchIntent: 'Structural Pipe Damage & Failure Restoration',
     distinctScope: 'Physical structural repair, spot excavation, or pipe relining for broken, cracked, or collapsed sewer pipes.',
     descriptiveAnchorText: 'Structural Sewer Line Repair in {city}',
-    secondaryKeywords: ['fix collapsed sewer line {city}', 'trenchless sewer repair {city}', 'broken sewer pipe replacement {city}'],
+    secondaryKeywords: ['fix collapsed sewer line {city}', 'sewer backup repair {city}', 'broken sewer pipe replacement {city}'],
   },
   'hydro-jetting': {
     primaryKeywordPattern: 'hydro jetting {city} ID',

@@ -234,11 +234,11 @@ export default function Home() {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-500/20 text-blue-300 border border-blue-400/30 text-xs sm:text-sm font-semibold mb-6">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              24/7 Rapid Response in Boise & Treasure Valley
+              Direct Local Dispatch in Boise & Treasure Valley
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 tracking-tight">
-              Professional Drain Cleaning & Sewer Line Services
+              Local Drain Cleaning & Sewer Line Specialists in Boise, ID
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-200 mb-8 leading-relaxed font-normal">
